@@ -4,11 +4,10 @@ This project was created for the sole purpose of learning R through doing. I am 
 As always, I'm open to suggestions for better use of GitHub, as well as ideas, tips, and tricks for learning R.
 
 # Contents
-* Introduction: A Project for Learning R
-* The Learning Plan
-* Research Questions
-* Finding an Open Dataset of Interest
-* Importing the Dataset in RStudio
-* Exploratory Data Analysis on the Dataset
+* [The Learning Plan](https://github.com/mjhendrickson/Learning-R/wiki/01.-Learning-Plan)
+* [Research Questions](https://github.com/mjhendrickson/Learning-R/wiki/02.-Research-Questions)
+* [Finding an Open Dataset of Interest](https://github.com/mjhendrickson/Learning-R/wiki/03.-Finding-an-Open-Dataset)
+* [Importing the Dataset in RStudio](https://github.com/mjhendrickson/Learning-R/wiki/04.-Importing-Dataset)
+* [Exploratory Data Analysis on the Dataset](https://github.com/mjhendrickson/Learning-R/wiki/05.-Exploratory-Data-Analysis)
 * Correcting and Altering the Dataset
 * Visualize the Data
