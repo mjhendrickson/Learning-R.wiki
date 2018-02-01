@@ -1,4 +1,4 @@
-# The Learning Plan:
+# The Learning Plan
 1. Find an open dataset of interest
 2. Import the dataset into RStudio ([download here](https://www.rstudio.com/products/rstudio/download/))
 3. Exploratory data analysis on the dataset
