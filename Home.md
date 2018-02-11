@@ -11,4 +11,4 @@ As always, I'm open to suggestions for better use of GitHub, as well as ideas, t
 * [Exploratory Data Analysis on the Dataset](https://github.com/mjhendrickson/Learning-R/wiki/05.-Exploratory-Data-Analysis)
 * [Correcting and Altering the Dataset](https://github.com/mjhendrickson/Learning-R/wiki/06.-Correcting-and-Altering-the-Dataset)
 * Visualize the Data
-* [References & Resources](https://github.com/mjhendrickson/Learning-R/wiki/7.-References-&-Resources)
+* [References & Resources](https://github.com/mjhendrickson/Learning-R/wiki/07.-References-&-Resources)
