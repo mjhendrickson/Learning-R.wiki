@@ -7,8 +7,7 @@ As always, I'm open to suggestions for better use of GitHub, as well as ideas, t
 * [The Learning Plan](https://github.com/mjhendrickson/Learning-R/wiki/01.-Learning-Plan)
 * [Research Questions](https://github.com/mjhendrickson/Learning-R/wiki/02.-Research-Questions)
 * [Finding an Open Dataset of Interest](https://github.com/mjhendrickson/Learning-R/wiki/03.-Finding-an-Open-Dataset)
-* [Importing the Dataset in RStudio](https://github.com/mjhendrickson/Learning-R/wiki/04.-Importing-Dataset)
+* [Importing, Joining, and Altering the Datasets in RStudio](https://github.com/mjhendrickson/Learning-R/wiki/04.-Importing,-Joining,-&-Altering-the-Datasets)
 * [Exploratory Data Analysis on the Dataset](https://github.com/mjhendrickson/Learning-R/wiki/05.-Exploratory-Data-Analysis)
-* [Correcting and Altering the Dataset](https://github.com/mjhendrickson/Learning-R/wiki/06.-Correcting-and-Altering-the-Dataset)
 * Visualize the Data
-* [References & Resources](https://github.com/mjhendrickson/Learning-R/wiki/07.-References-&-Resources)
+* [References & Resources](https://github.com/mjhendrickson/Learning-R/wiki/06.-References-&-Resources)
